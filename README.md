@@ -7,142 +7,103 @@
 </h1>
 
 <h3 align="center">
-  <a href="https://your-portfolio-link.com">🎓 Actively seeking a fully-funded PhD in Human-AI Interaction / Explainable AI</a>
+  MSc graduate working on RAG evaluation and low-resource NLP<br>
+  🎓 Looking for a fully funded PhD
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E86C1&center=true&vCenter=true&width=650&lines=MSc+Information+Systems+with+Computing+%40+DBS;Building+@WebiBook+%E2%80%94+AI-powered+webinar+discovery;Researching+AMED%3A+AI-Mediated+Epistemic+Dependency" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E86C1&center=true&vCenter=true&width=650&lines=Retrieval-Augmented+Generation;Biomedical+Question+Answering;Multilingual+and+Low-Resource+NLP" alt="Retrieval-augmented generation, biomedical question answering, multilingual and low-resource NLP" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PhD%20Status-Applications%20Open-critical?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MSc-Graduating%20Sept%202026-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Location-Dublin%2C%20Ireland-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MSc-Completed%20Sept%202026-blue?style=for-the-badge" alt="MSc completed September 2026" />
+  <img src="https://img.shields.io/badge/Location-Dublin%2C%20Ireland-green?style=for-the-badge" alt="Based in Dublin, Ireland" />
 </p>
 
 ---
 
 ### 🔭 What I'm doing right now
 
-- 🎯 **Hunting for a PhD** in Explainable AI / Human-AI Interaction — anchored around my own theoretical construct, **AMED (AI-Mediated Epistemic Dependency)**, which argues repeated exposure to sycophantic LLMs erodes users' independent epistemic judgment
-- 📄 Finishing my **MSc dissertation** on RAG chunking strategies — comparing fixed-size, sentence-based, semantic, and topic-aware chunking, evaluated with RAGAS (faithfulness, context recall, answer relevancy, context precision)
-- 🚀 Building **[WebiBook](https://www.webibook.in)** — an AI-powered webinar/learning discovery platform, ~95% built, pre-launch
-- 🩺 Working part-time as a **caregiver** in Ireland alongside all of the above
-
-<details>
-<summary><strong>🎓 Why a PhD, and what I'm looking for</strong> (click to expand)</summary>
-<br>
-
-I'm looking for supervisors working on explainability, critical human-AI interaction, or the cognitive/behavioral effects of LLMs on users. I apply with honest gap disclosure rather than overclaiming — if there's a methods gap, I say so and show how I'd close it.
-
-If any of this overlaps with your lab's work, I'd love to hear from you. Reach out via the contact links below.
-
-</details>
+- 🔬 Studying whether the passages a biomedical RAG system retrieves actually cover the evidence needed for a correct answer (manuscript in preparation)
+- 📄 A comparative study of chunking strategies for dense retrieval is **under review**
+- 🎯 Applying for **fully funded PhD positions**
 
 ---
 
-### 🚀 Featured project: [WebiBook](https://www.webibook.in)
+### 🧪 Research
 
-> AI-powered platform for discovering and learning from webinars — think semantic search meets curated learning paths.
+**Impact of Chunking Strategies on Retrieval Quality in RAG Systems** · MSc dissertation, 2026 · [Code](https://github.com/notyourbeast/Impact-of-Chunking-Strategies-on-Retrieval-Quality-in-RAG)
 
-- 🔗 **Live site:** [www.webibook.in](https://www.webibook.in)
-- 🧠 **Stack:** Next.js · PostgreSQL + pgvector · Gemini API
-- 📈 **Status:** ~95% built, pre-launch; currently indexing webinars and onboarding early users ahead of a public launch
-- 🎯 **Growth plan:** manual content indexing → early user onboarding → campus ambassador program
+- Compared fixed-size, sentence, semantic and topic-aware chunking, with the rest of the pipeline held fixed, on 50 Wikipedia documents and 30 Natural Questions queries
+- Built with Sentence Transformers (MiniLM), FAISS and a local Mistral model via Ollama
+- Evaluated with Precision@5, Answer Hit Rate@5 and MRR, using paired Wilcoxon signed-rank tests with Bonferroni correction
+- **Finding:** chunking changed the retrieved context size by up to 2.37×, but no difference in retrieval accuracy was statistically significant
 
-<details>
-<summary>More on the build</summary>
-<br>
+**Other research interests**
 
-WebiBook uses vector search (pgvector) over webinar/learning content to power semantic discovery, rather than relying on keyword search or manual tagging. It's built as a full-stack Next.js app with a growth strategy designed to seed real usage data before opening up publicly.
-
-</details>
+- Statistical evaluation and experimental design, including the reliability of LLM-based metrics
+- Machine learning for biomedical data: evidence coverage, faithfulness and hallucination
+- Interpretable and causal AI
 
 ---
 
-### 🧪 Research focus
+### 🌍 Multilingual NLP and low-resource languages
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I speak Marathi and Hindi, and I'm drawn to the question of why some languages stay low-resource. The parts I want to work on:
 
-**AMED — AI-Mediated Epistemic Dependency**
-Original construct examining how sustained exposure to sycophantic LLM behavior may erode users' independent judgment. Grounded in Self-Determination Theory and prior work on sycophancy as a structural RLHF artefact. Currently being developed into a standalone theoretical paper, engaging directly with a null result from recent related work.
+- **The feedback loop:** little data leads to weaker models, weaker models get used less, and less use means little new data. How does a language get out of that?
+- **Computational cost:** what it takes to train and run models for these languages, where data, compute and funding are all limited
+- **Standardisation and dialects:** what happens to dialects and non-standard varieties when datasets and models are built around one standard form
+- **Cross-lingual medical RAG:** retrieval, grounding and safety in English, Hindi and Marathi
 
-</td>
-<td width="50%" valign="top">
+---
 
-**RAG Evaluation & Chunking Strategies**
-MSc dissertation comparing chunking strategies (fixed-size, sentence-based, semantic, topic-aware) for retrieval-augmented generation, built on LangChain + FAISS + Mistral-7B and evaluated with the RAGAS framework.
+### 🚀 Side project: [WebiBook](https://www.webibook.in)
 
-</td>
-</tr>
-</table>
+A platform for discovering webinars through semantic search. Built with Next.js, PostgreSQL + pgvector and the Gemini API.
 
 ---
 
 ### 🎓 Education
 
-```
-MSc Information Systems with Computing — Dublin Business School
-└── Expected Sept 2026 · 2:1 Honours
+**MSc Information Systems with Computing**, Dublin Business School, Ireland<br>
+Sep 2025 – Sep 2026 · 2.1 Honours
 
-BCA — KLE Society's College of BCA, Karnataka, India
-└── 2022 – 2025 · CGPA 7.7/10
-```
+**Bachelor of Computer Applications (BCA)**, KLE Society's College of BCA, Karnataka, India<br>
+Aug 2022 – May 2025 · CGPA 7.7/10
 
 ---
 
 ### 🛠️ Skills
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-4B8BBE?style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <br>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-4B8BBE?style=flat-square" alt="FAISS" />
+  <img src="https://img.shields.io/badge/Sentence%20Transformers-FFB000?style=flat-square" alt="Sentence Transformers" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
   <br>
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
 </p>
-
-<details>
-<summary>Skills breakdown by category</summary>
-<br>
-
-| Category | Tools |
-|---|---|
-| ML / NLP | PyTorch, LangChain, FAISS, Sentence-Transformers, RAGAS, Mistral-7B |
-| Data | Python, pandas, Power BI |
-| Full-stack | Next.js, PostgreSQL, pgvector, Node.js |
-| Research & writing | LaTeX, academic report writing, IEEE-format proposals |
-
-</details>
-
----
-
-### 🥾 Outside of research
-
-When I'm not writing cover letters or debugging a RAG pipeline, I'm usually out on a trail — Howth Cliff Walk and Glendalough are regulars. I also tinker with side projects for fun, from social content experiments to the odd quant-finance model.
 
 ---
 
 ### 📫 Get in touch
 
+If your group works on any of this, I'd love to hear from you. Away from the desk, I'm usually walking Howth or Glendalough.
+
 <p>
-  <a href="mailto:saishiragave@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/saiprasad-shiragave-a16522271/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.webibook.in"><img src="https://img.shields.io/badge/WebiBook-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</p>
-
-<p align="center"><em>If you're a PhD supervisor working on XAI, human-AI trust, or LLM cognitive effects — my inbox is open.</em></p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=your-github-username&style=flat-square&color=blue" alt="Profile views" />
+  <a href="mailto:saiprasadpshiragave@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/saiprasad-shiragave-a16522271/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://scholar.google.com/citations?hl=en&user=IGOCkqMAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
 </p>
